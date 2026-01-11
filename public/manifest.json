@@ -1,0 +1,36 @@
+{
+  "short_name": "Gayatri",
+  "name": "Gayatri Choudhury | Aspiring Web Developer",
+  "description": "Personal portfolio website of Gayatri Choudhury — student, intern, and aspiring web developer passionate about frontend development and building creative projects.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#030b1e",
+  "background_color": "#030b1e",
+  "categories": [
+    "technology",
+    "education",
+    "portfolio"
+  ],
+  "lang": "en-IN"
+}
